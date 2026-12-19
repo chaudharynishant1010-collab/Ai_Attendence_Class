@@ -2,7 +2,7 @@
 
 A simple, fast web app that helps students and teachers manage classes in one place.
 
-🔗 Live Demo:https://snapclass1-2.onrender.com/
+🔗 Live Demo:https://snapclass1-azyq2e2n7xeeguamhnjr44.streamlit.app/
 
 📖 Overview
 
